@@ -136,7 +136,8 @@ PDFs; without it the roundup still posts, the run goes red and the log says
 
 ## Deployment — GitHub Actions (primary)
 
-Repo: **github.com/Aidan-Alexander/mel-intake** (private).
+Repo: **github.com/ambitiousImpact/mel-intake** (public; secrets stay hidden), in AIM's GitHub organisation
+so colleagues can share ownership. It moved there from Aidan's own account on 2026-12-09.
 
 1. The three secrets are set under **Settings → Secrets and variables → Actions**.
 2. Each job has its own workflow (see the repo layout). They run on cron and can also be
